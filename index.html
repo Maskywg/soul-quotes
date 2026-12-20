@@ -102,6 +102,19 @@ footer .big{font-family:var(--serif);font-size:1.1rem;color:var(--ink);margin-bo
 .fade{opacity:0;transform:translateY(18px)}
 .fade.in{opacity:1;transform:none;transition:opacity .8s ease,transform .8s ease}
 @media(max-width:600px){.grid{columns:1}.words{columns:1}.hero{min-height:80vh}.shuffle{margin-left:.4rem}}
+
+/* ---------- Music ---------- */
+.music{position:fixed;right:1.2rem;bottom:1.2rem;z-index:30;display:flex;align-items:center;gap:.6rem;border:1px solid var(--line);background:rgba(255,253,249,.94);backdrop-filter:blur(8px);color:var(--ink);font:inherit;font-size:.86rem;padding:.55rem 1.1rem .55rem .8rem;border-radius:999px;cursor:pointer;box-shadow:0 8px 24px rgba(60,40,20,.18);transition:.25s}
+.music:hover{border-color:var(--accent);color:var(--accent)}
+.music .eq{display:flex;align-items:flex-end;gap:2px;height:14px}
+.music .eq i{display:block;width:3px;height:4px;background:currentColor;border-radius:2px}
+.music.on .eq i{animation:eq 1s ease-in-out infinite}
+.music.on .eq i:nth-child(2){animation-delay:.25s}
+.music.on .eq i:nth-child(3){animation-delay:.5s}
+@keyframes eq{0%,100%{height:3px}50%{height:14px}}
+.music.hint{animation:pulse 2.2s ease-in-out 3}
+@keyframes pulse{0%,100%{box-shadow:0 8px 24px rgba(60,40,20,.18)}50%{box-shadow:0 0 0 8px rgba(180,87,47,.18),0 8px 24px rgba(60,40,20,.18)}}
+@media(max-width:600px){.music{right:.8rem;bottom:.8rem}}
 </style>
 </head>
 <body>
@@ -147,8 +160,22 @@ footer .big{font-family:var(--serif);font-size:1.1rem;color:var(--ink);margin-bo
   <div class="big">謝謝每一個願意把心裡那句話留下來的人</div>
   句子整理自一則 Threads 公開串文的留言區，依讚數挑選，留言者不具名。<br>
   標註作者的句子，出處為留言者自行註明，未逐一查證。<br>
-  照片皆為 AI 生成的虛構畫面，風格標籤僅指影像質感。
+  照片皆為 AI 生成的虛構畫面，風格標籤僅指影像質感。<br>
+  背景音樂：Nocturne in C-sharp Minor。
 </footer>
+
+<button class="music hint" id="music" aria-label="播放背景音樂"><span class="eq"><i></i><i></i><i></i></span><span id="musicTxt">播放音樂</span></button>
+<audio id="bgm" src="music.mp3" loop preload="none"></audio>
+
+<script>
+const bgm=document.getElementById('bgm'), mb=document.getElementById('music'), mt=document.getElementById('musicTxt');
+bgm.volume=.55;
+mb.addEventListener('click',()=>{
+  mb.classList.remove('hint');
+  if(bgm.paused){bgm.play().then(()=>{mb.classList.add('on');mt.textContent='暫停音樂'}).catch(()=>{})}
+  else{bgm.pause();mb.classList.remove('on');mt.textContent='播放音樂'}
+});
+</script>
 
 <script>
 const PHOTOS = [
