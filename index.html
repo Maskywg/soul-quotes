@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>讀到的時候，心輕輕震了一下｜靈魂震顫的句子</title>
+<meta name="description" content="一千萬人看過的一則提問：你有沒有讀到過什麼令自己靈魂震顫的句子？把留言裡最多人收藏的句子，配上十六種不同風格的照片。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="讀到的時候，心輕輕震了一下">
+<meta property="og:description" content="留言裡最多人收藏的句子，配上十六種不同風格的照片。每次打開，相框都會重新洗牌。">
+<meta property="og:image" content="images/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="讀到的時候，心輕輕震了一下">
+<meta name="twitter:description" content="留言裡最多人收藏的句子，配上十六種不同風格的照片。">
+<meta name="twitter:image" content="images/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f2ea; --ink:#2b2622; --soft:#7a6f63; --line:#e3d9ca; --accent:#b4572f;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU",serif; --sans:"Noto Sans TC","PingFang TC",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.8;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,22,16,.15) 0%,rgba(30,22,16,.2) 45%,rgba(30,22,16,.72) 100%)}
+.hero-inner{position:relative;z-index:1;width:min(980px,92%);margin:0 auto;padding:0 0 9vh}
+.eyebrow{font-size:.85rem;letter-spacing:.35em;opacity:.85;margin-bottom:1rem}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.1rem,6.2vw,4.2rem);line-height:1.3;letter-spacing:.06em;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero p{margin-top:1.4rem;max-width:34em;font-size:1.02rem;opacity:.92}
+.stats{display:flex;gap:2.2rem;margin-top:1.8rem;flex-wrap:wrap;font-size:.88rem;opacity:.9}
+.stats b{display:block;font-family:var(--serif);font-size:1.5rem;font-weight:600}
+
+/* ---------- Toolbar ---------- */
+.bar{position:sticky;top:0;z-index:20;background:rgba(247,242,234,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar-inner{width:min(1180px,94%);margin:0 auto;display:flex;align-items:center;gap:.6rem;padding:.7rem 0;overflow-x:auto;scrollbar-width:none}
+.bar-inner::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:#fffdf9;color:var(--ink);font:inherit;font-size:.88rem;padding:.35rem 1rem;border-radius:999px;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.shuffle{margin-left:auto;background:var(--accent);border-color:var(--accent);color:#fff}
+.shuffle:hover{color:#fff;filter:brightness(1.08)}
+
+/* ---------- Photo cards ---------- */
+.wrap{width:min(1180px,94%);margin:3.2rem auto 0}
+.sec-title{font-family:var(--serif);font-size:1.5rem;letter-spacing:.12em;margin-bottom:.4rem}
+.sec-sub{color:var(--soft);font-size:.92rem;margin-bottom:2rem}
+.grid{columns:3 320px;column-gap:2rem}
+.card{break-inside:avoid;margin:0 0 2.4rem;position:relative;transition:transform .35s ease,opacity .35s}
+.card:hover{transform:translateY(-4px) rotate(var(--tilt,0deg))}
+.card.hide{display:none}
+.quote{font-family:var(--serif);font-size:1.22rem;line-height:1.95;letter-spacing:.04em}
+.quote small{display:block;margin-top:.7rem;font-size:.8rem;color:var(--soft);letter-spacing:.04em;font-family:var(--sans)}
+.tag{display:inline-block;margin-top:.9rem;font-size:.72rem;letter-spacing:.14em;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:.05rem .7rem;font-family:var(--sans)}
+.card.long .quote{font-size:1.08rem;line-height:2.05}
+
+/* frame: polaroid */
+.f-polaroid{background:#fff;padding:.9rem .9rem 1.6rem;box-shadow:0 10px 28px rgba(60,40,20,.16);transform:rotate(var(--tilt,-1.2deg))}
+.f-polaroid img{aspect-ratio:1/1;object-fit:cover;width:100%;filter:saturate(.95)}
+.f-polaroid .txt{padding:1.1rem .4rem 0}
+/* frame: film strip */
+.f-film{background:#1f1b18;color:#f3ece2;padding:1.8rem .8rem 1.4rem;position:relative;border-radius:4px;box-shadow:0 10px 28px rgba(0,0,0,.25)}
+.f-film::before,.f-film::after{content:"";position:absolute;left:0;right:0;height:.9rem;background:repeating-linear-gradient(90deg,transparent 0 .55rem,#f3ece2 .55rem 1rem,transparent 1rem 1.5rem);opacity:.75;-webkit-mask:linear-gradient(#000,#000);}
+.f-film::before{top:.45rem;height:.55rem}
+.f-film::after{bottom:.4rem;height:.55rem}
+.f-film img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.f-film .txt{padding:1rem .5rem .6rem}
+.f-film .tag{color:#b9ad9d;border-color:#4a423a}
+.f-film .quote small{color:#b9ad9d}
+/* frame: arch */
+.f-arch img{aspect-ratio:3/4;object-fit:cover;width:100%;border-radius:999px 999px 14px 14px;box-shadow:0 12px 30px rgba(60,40,20,.18)}
+.f-arch .txt{padding:1.3rem .4rem 0;text-align:center}
+/* frame: tape */
+.f-tape{background:#fffdf9;padding:1rem;border:1px solid var(--line);box-shadow:0 8px 22px rgba(60,40,20,.1);transform:rotate(var(--tilt,1deg))}
+.f-tape::before{content:"";position:absolute;top:-.9rem;left:50%;width:6.2rem;height:1.8rem;margin-left:-3.1rem;background:rgba(214,176,120,.55);transform:rotate(-3deg)}
+.f-tape img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.f-tape .txt{padding:1.1rem .3rem .3rem}
+/* frame: overlay */
+.f-over{border-radius:18px;overflow:hidden;color:#fff;box-shadow:0 12px 30px rgba(40,25,10,.25)}
+.f-over img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.f-over .txt{position:absolute;inset:auto 0 0 0;padding:4rem 1.4rem 1.4rem;background:linear-gradient(180deg,transparent,rgba(20,14,10,.82))}
+.f-over .tag{color:#e8dccb;border-color:rgba(255,255,255,.35)}
+.f-over .quote small{color:#e8dccb}
+/* frame: plain rounded */
+.f-plain img{aspect-ratio:3/2;object-fit:cover;width:100%;border-radius:10px}
+.f-plain .txt{padding:1.2rem .2rem 0;border-left:3px solid var(--accent);margin-top:1.2rem;padding-left:1rem}
+
+/* ---------- Text only ---------- */
+.words{margin:4rem auto 0;columns:2 340px;column-gap:3rem}
+.w{break-inside:avoid;padding:1.3rem 0;border-top:1px solid var(--line)}
+.w.hide{display:none}
+.w .quote{font-size:1.08rem}
+.w .quote small{margin-top:.5rem}
+footer{margin:6rem auto 0;padding:3rem 0 4rem;border-top:1px solid var(--line);text-align:center;color:var(--soft);font-size:.82rem;line-height:2}
+footer .big{font-family:var(--serif);font-size:1.1rem;color:var(--ink);margin-bottom:.8rem;letter-spacing:.1em}
+.fade{opacity:0;transform:translateY(18px)}
+.fade.in{opacity:1;transform:none;transition:opacity .8s ease,transform .8s ease}
+@media(max-width:600px){.grid{columns:1}.words{columns:1}.hero{min-height:80vh}.shuffle{margin-left:.4rem}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="images/hero.jpg" alt="海邊電車窗外的黃昏海岸">
+  <div class="hero-inner">
+    <div class="eyebrow">一則提問．一千萬人次瀏覽</div>
+    <h1>讀到的時候，<br>心輕輕震了一下</h1>
+    <p>有人在網路上問：「你有沒有讀到過什麼令自己靈魂震顫的句子？」留言一路往下捲，沒有盡頭。這裡收的，是被最多人按下收藏的那些。</p>
+    <div class="stats">
+      <div><b>950+</b>則留言讀過</div>
+      <div><b>16</b>張照片</div>
+      <div><b>16</b>種風格</div>
+    </div>
+  </div>
+</header>
+
+<nav class="bar">
+  <div class="bar-inner" id="chips">
+    <button class="chip on" data-t="all">全部</button>
+    <button class="chip" data-t="家人">家人</button>
+    <button class="chip" data-t="親子">親子</button>
+    <button class="chip" data-t="離別">離別</button>
+    <button class="chip" data-t="寵物">寵物</button>
+    <button class="chip" data-t="愛情">愛情</button>
+    <button class="chip" data-t="人生">人生</button>
+    <button class="chip shuffle" id="shuffle">🎲 重新洗牌</button>
+  </div>
+</nav>
+
+<main class="wrap">
+  <h2 class="sec-title">十六張照片，十六句話</h2>
+  <p class="sec-sub">每張照片的風格都不一樣；相框和排列順序，每次打開都會隨機重抽。</p>
+  <section class="grid" id="grid"></section>
+
+  <h2 class="sec-title" style="margin-top:5rem">還有一些，不用照片也夠重</h2>
+  <p class="sec-sub">留言裡其他被反覆轉貼的句子。</p>
+  <section class="words" id="words"></section>
+</main>
+
+<footer>
+  <div class="big">謝謝每一個願意把心裡那句話留下來的人</div>
+  句子整理自一則 Threads 公開串文的留言區，依讚數挑選，留言者不具名。<br>
+  標註作者的句子，出處為留言者自行註明，未逐一查證。<br>
+  照片皆為 AI 生成的虛構畫面，風格標籤僅指影像質感。
+</footer>
+
+<script>
+const PHOTOS = [
+  {id:'q01', t:['人生'], style:'日系空氣感', q:'今天就是你餘生最年輕的一天。'},
+  {id:'q02', t:['家人'], style:'Kodak 底片', long:true, q:'半截入土的意思，就是當你的父母入土後，這世上一部分關於你的記憶，也就永遠入土了。從此沒有人記得你小時候的模樣、你第一次開口講話、第一次蹣跚學步、第一天去上學。這些你自己都記不住的東西，是你生命的一部分；而隨著他們離世，這部分的你，也就跟著他們永遠消散了。'},
+  {id:'q03', t:['人生'], style:'微距', q:'大家都記得四葉草的花語是幸運，但都忘記三葉草的花語是幸福。人們顧著尋找幸運，卻忽略了滿地幸福。'},
+  {id:'q04', t:['寵物'], style:'寶麗來', q:'養寵物就是……他會一點一點帶走你的悲傷，最後再一次還給你。'},
+  {id:'q05', t:['離別'], style:'星空長曝光', q:'當愛的人過世，從此我不再害怕死亡，因為我會再次遇到他。'},
+  {id:'q06', t:['人生'], style:'空拍', q:'大家都祝你快樂，我只願你歷盡山河仍覺人間值得。'},
+  {id:'q07', t:['人生'], style:'電影感夜景', q:'把自己活成一道光，因為你不知道誰會藉由你的光走出黑暗。'},
+  {id:'q08', t:['人生'], style:'黑白紀實', q:'自由就像空氣，你只有在窒息時，才會察覺它的存在。'},
+  {id:'q09', t:['親子'], style:'柔焦人像', q:'寧願暫停管教，也不要在情緒最高點繼續教育孩子。孩子可以晚一點教，但情緒需要先被安放。'},
+  {id:'q10', t:['家人'], style:'黑白街拍', q:'你第一次沒有牙齒的時候，媽媽等你；你第二次沒有牙齒的時候，媽媽就來接你。'},
+  {id:'q11', t:['離別'], style:'Cinestill 夜景', q:'我們很多人可能不知道的是，大部分人和你已經見完了此生的最後一面了。', by:'留言者標註：東野圭吾《盛夏的方程式》'},
+  {id:'q12', t:['親子'], style:'逆光暖調', q:'去成為那個你小時候，最需要的大人。'},
+  {id:'q13', t:['愛情'], style:'雙重曝光', q:'你選擇和怎樣的人共度餘生，其實是在選擇你想要跟怎樣的自己共度餘生。'},
+  {id:'q14', t:['愛情'], style:'雨窗散景', q:'你轉了一圈發現我最好，我轉了一圈發現誰都比你好。後來我才發現，有人對你好和有人只對你好，是兩碼事。'},
+  {id:'q15', t:['離別'], style:'紅外線夢境', q:'「能不能最後抱我一次？」「為什麼是最後一次呢？」「因為我怕，下一次夢不到你了。」'},
+  {id:'q16', t:['寵物'], style:'85mm 人像', q:'養寵物就像跟快樂借高利貸一樣，等到要還的那天，才發現自己根本還不起。'}
+];
+
+const WORDS = [
+  {t:['家人'], q:'父母走了以後，這世上就再也沒有人完整記得你小時候的模樣了。'},
+  {t:['家人'], q:'人沒有兩顆心臟，但是母親有過。'},
+  {t:['家人'], q:'人為什麼會有虛歲？因為母親多擁有你近一年。'},
+  {t:['家人'], q:'你想裝病不上學時，你的父母都在裝健康上班。'},
+  {t:['家人'], q:'父母離世，失去的不只是至親，也是這世上最早認識自己的人。'},
+  {t:['親子'], q:'沒有孩子時，無法想像有你的生活；有了孩子後，無法想像沒有你的日子。'},
+  {t:['親子'], q:'孩子不會討厭你，但是他會討厭自己。'},
+  {t:['親子'], q:'小孩子沒義務去承受大人留下來的生活壓力。'},
+  {t:['離別'], q:'如果有人反覆講同一件事，別嫌煩，是那一頁太重了，他一個人翻不過去。'},
+  {t:['離別'], q:'我們成全了遺憾，遺憾卻沒有盡頭。'},
+  {t:['離別'], q:'你說你不想遺憾，你卻成為我的遺憾。'},
+  {t:['離別'], q:'曾經流產過的我，永遠都會記得那個不曾出世的孩子，因為除了我，沒有人能見證他曾經存在。'},
+  {t:['離別'], q:'對我說，做到這裡已經做得很好了，辛苦了。就算不能笑著送我走，也請不要責怪我。'},
+  {t:['寵物'], q:'很多人不再養寵物，是不想承受離別的痛苦；但我願意用我的傷心，去換牠一輩子的幸福。'},
+  {t:['愛情'], q:'愛情不會因為被傷透了就結束，我們總在白天釋懷、深夜又淪陷。可是我們都忘了，談戀愛是為了比單身更幸福啊。'},
+  {t:['愛情'], q:'一段感情很美好，不代表它永遠不會遇到困難；但遇到困難，也不代表那些美好從來不存在。'},
+  {t:['愛情'], q:'如果別人知道妳花了多久，才找回平靜和快樂，就會明白為什麼妳會慎重選擇走進妳生活的人。'},
+  {t:['人生'], q:'這世上本就沒有任何一句話可以讓你醍醐灌頂；真正讓你醍醐灌頂的，只能是一段經歷，而那句話，只是火藥庫內劃燃的一根火柴。'},
+  {t:['人生'], q:'現實是反過來的：花很多時間，最後還是得不到自己想要的生活，直到倒下才發現，想要的生活垂手可得，只需要一副健康的身體就足夠了。'},
+  {t:['人生'], q:'人生最大的遺憾，是一個人無法同時擁有青春和對青春的感受。'},
+  {t:['人生'], q:'父母不見你暮年，伴侶不見你童年，兒女不見你風華，友人不見你過往，眾生只見片段，唯有自己，閱盡一生。'},
+  {t:['人生'], q:'我從不後悔對任何一個人好，哪怕是看錯人，哪怕是被辜負，哪怕是撞南牆，因為我對你好，不代表你有多好，只是因為我很好。', by:'留言者標註：楊絳'},
+  {t:['人生'], q:'錯誤經不起失敗，但是真理卻不怕失敗。', by:'留言者標註：泰戈爾《飛鳥集》'}
+];
+
+const FRAMES = ['f-polaroid','f-film','f-arch','f-tape','f-over','f-plain'];
+const grid = document.getElementById('grid');
+const words = document.getElementById('words');
+let cur = 'all';
+
+function rnd(a){return a[Math.floor(Math.random()*a.length)]}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+
+function renderPhotos(){
+  grid.innerHTML='';
+  shuffle(PHOTOS).forEach(p=>{
+    const f = p.long ? 'f-tape' : rnd(FRAMES);
+    const tilt = (Math.random()*3-1.5).toFixed(2)+'deg';
+    const el = document.createElement('figure');
+    el.className = 'card fade '+f+(p.long?' long':'');
+    el.style.setProperty('--tilt',tilt);
+    el.dataset.t = p.t.join(',');
+    el.innerHTML = `<img loading="lazy" src="images/${p.id}.jpg" alt="${p.style}風格的照片">
+      <figcaption class="txt"><div class="quote">${p.q}${p.by?`<small>${p.by}</small>`:''}</div><span class="tag">${p.style}</span></figcaption>`;
+    grid.appendChild(el);
+  });
+  observe(); applyFilter();
+}
+function renderWords(){
+  words.innerHTML='';
+  shuffle(WORDS).forEach(w=>{
+    const el=document.createElement('div');
+    el.className='w fade'; el.dataset.t=w.t.join(',');
+    el.innerHTML=`<div class="quote">${w.q}${w.by?`<small>${w.by}</small>`:''}</div>`;
+    words.appendChild(el);
+  });
+  observe(); applyFilter();
+}
+function applyFilter(){
+  document.querySelectorAll('.card,.w').forEach(e=>{
+    e.classList.toggle('hide', cur!=='all' && !e.dataset.t.split(',').includes(cur));
+  });
+}
+let io;
+function observe(){
+  io && io.disconnect();
+  io = new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+  document.querySelectorAll('.fade').forEach(e=>io.observe(e));
+}
+document.getElementById('chips').addEventListener('click',e=>{
+  const b=e.target.closest('.chip'); if(!b) return;
+  if(b.id==='shuffle'){renderPhotos();renderWords();return}
+  document.querySelectorAll('.chip[data-t]').forEach(c=>c.classList.toggle('on',c===b));
+  cur=b.dataset.t; applyFilter();
+});
+renderPhotos(); renderWords();
+</script>
+</body>
+</html>
